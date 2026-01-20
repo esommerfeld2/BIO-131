@@ -1,0 +1,36 @@
+---
+title: "Citations for Macro Paper"
+format: html
+editor: visual
+bibliography: biomacrocit.bib
+---
+
+To get in text citations
+
+[@arthur_effect_1982]
+
+[@kim_impact_2018]
+
+[@grant_investigating_2017]
+
+[@kelly_impact_2012]
+
+[@R]
+
+[@tidy]
+
+[@vegan]
+
+[@United]
+
+[@Chaves]
+
+[@Sun]
+
+[@SUREN]
+
+[@Pritchard]
+
+Pratt MC. 2024. Intro to Macroinvertebrates. Biology 131 Laboratory Manual.  Northampton (MA): Smith College.
+
+Yay citations
